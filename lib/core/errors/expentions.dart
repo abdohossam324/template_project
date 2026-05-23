@@ -1,5 +1,5 @@
 import 'package:dio/dio.dart';
-import 'package:happytech_clean_architecture/core/errors/error_model.dart';
+import 'package:flutter_starter_template/core/errors/error_model.dart';
 
 //!ServerException
 class ServerException implements Exception {
